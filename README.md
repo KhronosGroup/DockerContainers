@@ -6,6 +6,13 @@ Khronos documentation and software.
 Images built from this github repository are pushed to the Dockerhub
 repository https://hub.docker.com/r/khronosgroup/docker-images.
 
+**NOTE** CI used to build all the images with Dockerfiles from this repo.
+We are no longer doing this because the Dockerfiles are mostly unrelated,
+and a failure in one image build would skip following attempts.
+People who update or add new Dockerfiles should be prepared to build and
+deploy to dockerhub locally (n.b. CI never pushed images to Dockerhub, so
+this was always needed).
+
 ## Structure
 
 Each Dockerfile is named `<tag>.Dockerfile` where `<tag>` (e.g. `openxr`, `asciidoctor-spec`)
