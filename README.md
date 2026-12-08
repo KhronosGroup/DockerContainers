@@ -32,6 +32,8 @@ In general, any additional arguments are forwarded on to `docker build` except t
 - `./build-all.sh` - Just calls `./build-one.sh` on all the tags listed in it. Use as `./build-all.sh push`
   to push all images to Dockerhub.
   If you add a new Dockerfile to this repo, add it to this script too.
+- If you have trouble building images with timeouts accessing package repositories that are used, or with failed DNS resolution, attempt building by adding `--network host --no-cache` to the build-one.sh command options.
+  - This may be a geolocation issue. @oddhack has experienced it repeatedly from Portugal.
 
 ## Container Hashes
 
