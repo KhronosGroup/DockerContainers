@@ -52,8 +52,8 @@ RUN env DEBIAN_FRONTEND=noninteractive apt-get update -qq && \
 
 # Basic gems
 RUN gem install rake asciidoctor coderay json-schema rghost rouge hexapdf
-# Newer versions break our index customizer, haven't figured out the fix yet.
-RUN gem install asciidoctor-pdf --version 1.6.2
+# The OpenXR PDF theme, Makefiles and index customizer require asciidoctor-pdf 2.x.
+RUN gem install asciidoctor-pdf --version 2.3.28
 # RUN MATHEMATICAL_SKIP_STRDUP=1 gem install asciidoctor-mathematical
 
 # Ensure the outdated certificates aren't around.
